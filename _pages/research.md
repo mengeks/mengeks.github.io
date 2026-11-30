@@ -46,27 +46,27 @@ IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2020
 
 **Time-Varying Causal Survival Learning under Staggered Adoption** <br>
 *Xiang Meng*, Iavor Bojinov <br>
-arXiv:2503.00730. Preliminary version at AAAI-25 Workshop on Artificial Intelligence with Causal Techniques; journal version in preparation. <br>
+Under review. arXiv:2503.00730. Preliminary version at AAAI-25 Workshop on Artificial Intelligence with Causal Techniques. <br>
 [[Paper]({{ "/files/Time_Varying_Causal_Survival_Learning.pdf" | relative_url }})] [[arXiv](https://arxiv.org/abs/2503.00730)]
 
 **Average cause-specific hazard: A censoring-invariant measure of event burden under competing risks** <br>
 K. Nabi&dagger;, *Xiang Meng*, Lu Tian, J. Connors, D. Schrag, Hajime Uno <br>
-Major revision, Biometrics. <br>
+Major revision. <br>
 [[Paper](https://arxiv.org/abs/2607.13293)]
 
 **Efficient and Debiased Learning of Average Hazards Under Non-Proportional Hazards** <br>
 *Xiang Meng*, Lu Tian, Kenneth Kehl, Hajime Uno <br>
-Under review, Statistical Methods in Medical Research. arXiv:2602.13475. <br>
+Under review. arXiv:2602.13475. <br>
 [[Paper](https://arxiv.org/abs/2602.13475)]
 
 **Simple and reliable inference for matching estimators: A single-matching variance approach** <br>
 *Xiang Meng*, Aaron Smith, Luke Miratrix <br>
-Under review, Journal of Econometrics. arXiv:2506.11317. <br>
+Under review. arXiv:2506.11317. <br>
 [[Paper]({{ "/files/inf-matching-main_submitted-July2026.pdf" | relative_url }})] [[arXiv](https://arxiv.org/abs/2506.11317)]
 
 **A cosine-projection framework for choosing among tests based on the Cox model, restricted mean survival time, and average hazard in survival trials** <br>
 *Xiang Meng*, Lu Tian, Hajime Uno <br>
-Under review, Biometrics. arXiv:2610.15149. <br>
+Under review. arXiv:2610.15149. <br>
 [[Paper](https://arxiv.org/abs/2610.15149)]
 
 **Evaluation of the HeartSteps online sampling algorithm** <br>
