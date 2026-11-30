@@ -70,8 +70,8 @@ Under review, Biometrics. arXiv:2610.15149. <br>
 [[Paper](https://arxiv.org/abs/2610.15149)]
 
 **Evaluation of the HeartSteps online sampling algorithm** <br>
-*Xiang Meng*, Walter Dempsey, Peng Liao, Nancy Reid, Predrag Klasnja, Susan Murphy <br>
-Revision in preparation. arXiv:2501.02137. <br>
+*Xiang Meng*, Walter Dempsey, Peng Liao, Nick Reid, Predrag Klasnja, Susan Murphy <br>
+Under review. arXiv:2501.02137. <br>
 [[Paper](https://arxiv.org/abs/2501.02137)]
 
 ## Working papers
