@@ -13,9 +13,10 @@ permalink: /research/
 Political Analysis (2026, in press). <br>
 [[Paper](https://arxiv.org/abs/2411.05246)] [[R package](https://github.com/MiratrixCARESLab/CSMatch)] [[Replication Data](https://doi.org/10.7910/DVN/5HB8LO)]
 
-**ScoreCausal: Learning the causal embedding directly via score-ratio dimension reduction** <br>
+**Learning Prognostic Representations via Score-Ratio Dimension Reduction** <br>
 *Xiang Meng*, Aaron Smith <br>
-NeurIPS 2026 Workshop on World Models for High-Stakes Health (WMHS); also accepted at STAI-X.
+NeurIPS 2026 Workshop on World Models for High-Stakes Health (WMHS); also accepted at STAI-X. <br>
+[[Paper]({{ "/files/Score_Ratio_Dimension_Reduction.pdf" | relative_url }})]
 
 **REFINE2: A simplified simulation tool to help epidemiologists evaluate the suitability and sensitivity of effect estimation within user-specified data** <br>
 *Xiang Meng*, Jonathan Huang <br>
