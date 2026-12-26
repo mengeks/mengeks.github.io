@@ -74,13 +74,15 @@ Under review. arXiv:2610.15149. <br>
 Under review. arXiv:2501.02137. <br>
 [[Paper](https://arxiv.org/abs/2501.02137)]
 
+**Rank Matching: Causal Matching When Historical Outcomes Change Scale** <br>
+*Xiang Meng* <br>
+Preprint. <br>
+[[Paper]({{ "/files/Rank_Matching.pdf" | relative_url }})]
+
 ## Working papers
 
 **Oncology causal inference: Learning from past decisions to inform future care** <br>
 Kenneth Kehl, *Xiang Meng*
-
-**Causal matching with a rank-learned prognostic score** <br>
-*Xiang Meng*
 
 **Generalized method of moments estimation for average hazard regression using pseudo-observations** <br>
 *Xiang Meng*, Yuze Wei&dagger;, Hajime Uno
